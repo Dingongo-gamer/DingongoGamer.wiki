@@ -1,1 +1,5 @@
-Welcome to the DingongoGamer wiki!
+## Mis juegos favoritos
+* Super Bear Adventure
+* Super mario Bros
+* Roblox
+*Minecraft
